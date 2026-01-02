@@ -1,0 +1,124 @@
+## 🚀 RENDER DEPLOYMENT - COPY-PASTE GUIDE
+
+### STEP 1: BASIC INFORMATION
+Copy each value exactly as shown:
+
+**Service Name:**
+```
+ai-diet-planner-backend
+```
+
+**Environment/Runtime:**
+```
+Python 3
+```
+
+**Region:**
+```
+Oregon (US West)
+```
+
+**Branch:**
+```
+main
+```
+
+**Root Directory:**
+```
+backend
+```
+
+---
+
+### STEP 2: BUILD COMMANDS
+
+**Build Command:**
+```
+pip install -r requirements.txt
+```
+
+**Start Command:**
+```
+uvicorn main:app --host 0.0.0.0 --port $PORT
+```
+
+---
+
+### STEP 3: ENVIRONMENT VARIABLES (4 total)
+
+Click "Add Environment Variable" button 4 times and add these:
+
+**Variable 1:**
+Key:
+```
+MONGO_URI
+```
+Value:
+```
+mongodb+srv://admin:admin123@cluster0.hq2kd.mongodb.net/diet_planner?retryWrites=true&w=majority
+```
+
+**Variable 2:**
+Key:
+```
+JWT_SECRET
+```
+Value:
+```
+ai-diet-planner-super-secret-jwt-key-2026-production
+```
+
+**Variable 3:**
+Key:
+```
+GEMINI_API_KEY
+```
+Value:
+```
+AIzaSyCsz93ArbtNgQV1KexfQ09eDiTXcKEpkoY
+```
+
+**Variable 4:**
+Key:
+```
+GEMINI_MODEL
+```
+Value:
+```
+gemini-flash-lite-latest
+```
+
+---
+
+### STEP 4: INSTANCE TYPE
+
+Select:
+```
+Free ($0/month)
+```
+
+---
+
+### STEP 5: CLICK "CREATE WEB SERVICE"
+
+Wait 5-10 minutes for deployment to complete.
+
+---
+
+## 🔗 AFTER DEPLOYMENT:
+
+1. Copy your Render backend URL (will be like: https://ai-diet-planner-backend.onrender.com)
+2. Update Vercel frontend environment variable
+3. Seed database (via Render Shell)
+
+---
+
+## ✅ CHECKLIST:
+- [ ] Service name: ai-diet-planner-backend
+- [ ] Environment: Python 3
+- [ ] Root Directory: backend
+- [ ] Build command added
+- [ ] Start command added
+- [ ] 4 environment variables added
+- [ ] Free tier selected
+- [ ] Clicked "Create Web Service"

@@ -34,7 +34,8 @@ services:
       - PORT=8000
       - MONGODB_URI=mongodb://mongodb:27017/diet_planner
       - JWT_SECRET=your-super-secret-jwt-key-change-this
-      - GEMINI_API_KEY=AIzaSyCsz93ArbtNgQV1KexfQ09eDiTXcKEpkoY
+      - GEMINI_API_KEY=AIzaSyCSsYAgb9gcc3dLtgKA9b2MF8VAuLXcJkM
+      - GEMINI_MODEL=gemini-2.5-flash
       - ENVIRONMENT=development
     # volumes:
     #   - ./backend:/app

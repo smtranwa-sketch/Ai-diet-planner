@@ -6,7 +6,7 @@ import { getToken, clearToken } from "./auth";
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ??
   (import.meta.env.PROD
-    ? "https://smart-ai-diet-backend-production.up.railway.app"
+    ? "https://ai-diet-planner-qc3h.onrender.com"
     : "http://localhost:8000");
 
 const createApiClient = (): AxiosInstance =>

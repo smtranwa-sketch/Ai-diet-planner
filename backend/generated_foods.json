@@ -1,0 +1,7974 @@
+[
+  {
+    "food": "Idli with Sambar",
+    "calories": 202,
+    "protein": 6.1,
+    "carbs": 37,
+    "fat": 2.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Coconut Chutney",
+    "calories": 172,
+    "protein": 4.1,
+    "carbs": 30,
+    "fat": 5.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Tomato Chutney",
+    "calories": 139,
+    "protein": 3.1,
+    "carbs": 29,
+    "fat": 1.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Peanut Chutney",
+    "calories": 189,
+    "protein": 5.6,
+    "carbs": 30,
+    "fat": 5.9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Curd",
+    "calories": 164,
+    "protein": 5.6,
+    "carbs": 28,
+    "fat": 2.9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Pickle",
+    "calories": 119,
+    "protein": 3.1,
+    "carbs": 24,
+    "fat": 1.2000000000000002,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Butter",
+    "calories": 206,
+    "protein": 2.7,
+    "carbs": 22,
+    "fat": 11.9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Idli with Ghee",
+    "calories": 216,
+    "protein": 2.6,
+    "carbs": 22,
+    "fat": 13.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Idli",
+    "calories": 134,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 3.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Idli",
+    "calories": 124,
+    "protein": 3.6,
+    "carbs": 27,
+    "fat": 2.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Idli",
+    "calories": 114,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 1.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Idli",
+    "calories": 119,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 1.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Idli",
+    "calories": 164,
+    "protein": 4.6,
+    "carbs": 24,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Idli",
+    "calories": 154,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 5.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Idli",
+    "calories": 129,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 2.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Idli",
+    "calories": 119,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 1.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Idli",
+    "calories": 124,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 2.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Idli",
+    "calories": 119,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 1.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Idli",
+    "calories": 119,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 1.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Idli",
+    "calories": 124,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 2.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Idli",
+    "calories": 144,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 4.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Idli",
+    "calories": 134,
+    "protein": 3.6,
+    "carbs": 24,
+    "fat": 3.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Sambar",
+    "calories": 434,
+    "protein": 11.5,
+    "carbs": 75,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Coconut Chutney",
+    "calories": 404,
+    "protein": 9.5,
+    "carbs": 68,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Tomato Chutney",
+    "calories": 371,
+    "protein": 8.5,
+    "carbs": 67,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Peanut Chutney",
+    "calories": 421,
+    "protein": 11,
+    "carbs": 68,
+    "fat": 13.5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Curd",
+    "calories": 396,
+    "protein": 11,
+    "carbs": 66,
+    "fat": 10.5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Pickle",
+    "calories": 351,
+    "protein": 8.5,
+    "carbs": 62,
+    "fat": 8.8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Butter",
+    "calories": 438,
+    "protein": 8.1,
+    "carbs": 60,
+    "fat": 19.5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Dosa with Ghee",
+    "calories": 448,
+    "protein": 8,
+    "carbs": 60,
+    "fat": 20.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Dosa",
+    "calories": 366,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Dosa",
+    "calories": 356,
+    "protein": 9,
+    "carbs": 65,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Dosa",
+    "calories": 346,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Dosa",
+    "calories": 351,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Dosa",
+    "calories": 396,
+    "protein": 10,
+    "carbs": 62,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Dosa",
+    "calories": 386,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Dosa",
+    "calories": 361,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Dosa",
+    "calories": 351,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Dosa",
+    "calories": 356,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Dosa",
+    "calories": 351,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Dosa",
+    "calories": 351,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Dosa",
+    "calories": 356,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Dosa",
+    "calories": 376,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Dosa",
+    "calories": 366,
+    "protein": 9,
+    "carbs": 62,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Vada",
+    "calories": 200,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Vada",
+    "calories": 230,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Vada",
+    "calories": 220,
+    "protein": 8.0,
+    "carbs": 30.0,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Vada",
+    "calories": 210,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Vada",
+    "calories": 215,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Vada",
+    "calories": 260,
+    "protein": 9.0,
+    "carbs": 27.0,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Vada",
+    "calories": 250,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Vada",
+    "calories": 225,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Vada",
+    "calories": 215,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Vada",
+    "calories": 220,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Vada",
+    "calories": 215,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Vada",
+    "calories": 215,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Vada",
+    "calories": 220,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Vada",
+    "calories": 240,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Vada",
+    "calories": 230,
+    "protein": 8.0,
+    "carbs": 27.0,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Uttapam",
+    "calories": 190,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Uttapam",
+    "calories": 220,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Uttapam",
+    "calories": 210,
+    "protein": 6.0,
+    "carbs": 40.0,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Uttapam",
+    "calories": 200,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Uttapam",
+    "calories": 205,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Uttapam",
+    "calories": 250,
+    "protein": 7.0,
+    "carbs": 37.0,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Uttapam",
+    "calories": 240,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Uttapam",
+    "calories": 215,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Uttapam",
+    "calories": 205,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Uttapam",
+    "calories": 210,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Uttapam",
+    "calories": 205,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Uttapam",
+    "calories": 205,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Uttapam",
+    "calories": 210,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Uttapam",
+    "calories": 230,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Uttapam",
+    "calories": 220,
+    "protein": 6.0,
+    "carbs": 37.0,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Appam",
+    "calories": 130,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 3.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Appam",
+    "calories": 160,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 6.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Appam",
+    "calories": 150,
+    "protein": 4.0,
+    "carbs": 31,
+    "fat": 5.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Appam",
+    "calories": 140,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 4.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Appam",
+    "calories": 145,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 4.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Appam",
+    "calories": 190,
+    "protein": 5.0,
+    "carbs": 28,
+    "fat": 9.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Appam",
+    "calories": 180,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 8.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Appam",
+    "calories": 155,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 5.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Appam",
+    "calories": 145,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 4.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Appam",
+    "calories": 150,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 5.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Appam",
+    "calories": 145,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 4.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Appam",
+    "calories": 145,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 4.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Appam",
+    "calories": 150,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 5.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Appam",
+    "calories": 170,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 7.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Appam",
+    "calories": 160,
+    "protein": 4.0,
+    "carbs": 28,
+    "fat": 6.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Puttu",
+    "calories": 290,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Puttu",
+    "calories": 320,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Puttu",
+    "calories": 310,
+    "protein": 10.0,
+    "carbs": 55,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Puttu",
+    "calories": 300,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Puttu",
+    "calories": 305,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Puttu",
+    "calories": 350,
+    "protein": 11.0,
+    "carbs": 52,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Puttu",
+    "calories": 340,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Puttu",
+    "calories": 315,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Puttu",
+    "calories": 305,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Puttu",
+    "calories": 310,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Puttu",
+    "calories": 305,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Puttu",
+    "calories": 305,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Puttu",
+    "calories": 310,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Puttu",
+    "calories": 330,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Puttu",
+    "calories": 320,
+    "protein": 10.0,
+    "carbs": 52,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Upma",
+    "calories": 160,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 5.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Upma",
+    "calories": 190,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 8.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Upma",
+    "calories": 180,
+    "protein": 5,
+    "carbs": 31.6,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Upma",
+    "calories": 170,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Upma",
+    "calories": 175,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Upma",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 28.6,
+    "fat": 11.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Upma",
+    "calories": 210,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 10.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Upma",
+    "calories": 185,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Upma",
+    "calories": 175,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Upma",
+    "calories": 180,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Upma",
+    "calories": 175,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Upma",
+    "calories": 175,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Upma",
+    "calories": 180,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Upma",
+    "calories": 200,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 9.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Upma",
+    "calories": 190,
+    "protein": 5,
+    "carbs": 28.6,
+    "fat": 8.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Pongal",
+    "calories": 186,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 5.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Pongal",
+    "calories": 216,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 8.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Pongal",
+    "calories": 206,
+    "protein": 7,
+    "carbs": 35,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Pongal",
+    "calories": 196,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Pongal",
+    "calories": 201,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Pongal",
+    "calories": 246,
+    "protein": 8,
+    "carbs": 32,
+    "fat": 11.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Pongal",
+    "calories": 236,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 10.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Pongal",
+    "calories": 211,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Pongal",
+    "calories": 201,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Pongal",
+    "calories": 206,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Pongal",
+    "calories": 201,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Pongal",
+    "calories": 201,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Pongal",
+    "calories": 206,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Pongal",
+    "calories": 226,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 9.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Pongal",
+    "calories": 216,
+    "protein": 7,
+    "carbs": 32,
+    "fat": 8.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Paratha",
+    "calories": 260,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Paratha",
+    "calories": 290,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Paratha",
+    "calories": 280,
+    "protein": 6.4,
+    "carbs": 41,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Paratha",
+    "calories": 270,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Paratha",
+    "calories": 275,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Paratha",
+    "calories": 320,
+    "protein": 7.4,
+    "carbs": 38,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Paratha",
+    "calories": 310,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Paratha",
+    "calories": 285,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Paratha",
+    "calories": 275,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Paratha",
+    "calories": 280,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Paratha",
+    "calories": 275,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Paratha",
+    "calories": 275,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Paratha",
+    "calories": 280,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Paratha",
+    "calories": 300,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Paratha",
+    "calories": 290,
+    "protein": 6.4,
+    "carbs": 38,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Sambar",
+    "calories": 308,
+    "protein": 7.5,
+    "carbs": 37,
+    "fat": 15.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Coconut Chutney",
+    "calories": 278,
+    "protein": 5.5,
+    "carbs": 30,
+    "fat": 18.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Tomato Chutney",
+    "calories": 245,
+    "protein": 4.5,
+    "carbs": 29,
+    "fat": 14.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Peanut Chutney",
+    "calories": 295,
+    "protein": 7,
+    "carbs": 30,
+    "fat": 18.9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Curd",
+    "calories": 270,
+    "protein": 7,
+    "carbs": 28,
+    "fat": 15.9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Pickle",
+    "calories": 225,
+    "protein": 4.5,
+    "carbs": 24,
+    "fat": 14.200000000000001,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Butter",
+    "calories": 312,
+    "protein": 4.1,
+    "carbs": 22,
+    "fat": 24.9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Puri with Ghee",
+    "calories": 322,
+    "protein": 4,
+    "carbs": 22,
+    "fat": 26.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Puri",
+    "calories": 240,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 16.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Puri",
+    "calories": 230,
+    "protein": 5,
+    "carbs": 27,
+    "fat": 15.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Puri",
+    "calories": 220,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 14.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Puri",
+    "calories": 225,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 14.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Puri",
+    "calories": 270,
+    "protein": 6,
+    "carbs": 24,
+    "fat": 19.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Puri",
+    "calories": 260,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 18.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Puri",
+    "calories": 235,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 15.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Puri",
+    "calories": 225,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 14.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Puri",
+    "calories": 230,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 15.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Puri",
+    "calories": 225,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 14.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Puri",
+    "calories": 225,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 14.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Puri",
+    "calories": 230,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 15.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Puri",
+    "calories": 250,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 17.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Puri",
+    "calories": 240,
+    "protein": 5,
+    "carbs": 24,
+    "fat": 16.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Poha",
+    "calories": 146,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Poha",
+    "calories": 176,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Poha",
+    "calories": 166,
+    "protein": 4.4,
+    "carbs": 33,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Poha",
+    "calories": 156,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Poha",
+    "calories": 161,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Poha",
+    "calories": 206,
+    "protein": 5.4,
+    "carbs": 30,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Poha",
+    "calories": 196,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Poha",
+    "calories": 171,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Poha",
+    "calories": 161,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Poha",
+    "calories": 166,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Poha",
+    "calories": 161,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Poha",
+    "calories": 161,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Poha",
+    "calories": 166,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Poha",
+    "calories": 186,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Poha",
+    "calories": 176,
+    "protein": 4.4,
+    "carbs": 30,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Thepla",
+    "calories": 180,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 6.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Thepla",
+    "calories": 210,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Thepla",
+    "calories": 200,
+    "protein": 6.4,
+    "carbs": 31.6,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Thepla",
+    "calories": 190,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Thepla",
+    "calories": 195,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Thepla",
+    "calories": 240,
+    "protein": 7.4,
+    "carbs": 28.6,
+    "fat": 12.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Thepla",
+    "calories": 230,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 11.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Thepla",
+    "calories": 205,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Thepla",
+    "calories": 195,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Thepla",
+    "calories": 200,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Thepla",
+    "calories": 195,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Thepla",
+    "calories": 195,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Thepla",
+    "calories": 200,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Thepla",
+    "calories": 220,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 10.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Thepla",
+    "calories": 210,
+    "protein": 6.4,
+    "carbs": 28.6,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Cheela",
+    "calories": 154,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 5.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Cheela",
+    "calories": 184,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 8.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Cheela",
+    "calories": 174,
+    "protein": 8.4,
+    "carbs": 28.4,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Cheela",
+    "calories": 164,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Cheela",
+    "calories": 169,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Cheela",
+    "calories": 214,
+    "protein": 9.4,
+    "carbs": 25.4,
+    "fat": 11.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Cheela",
+    "calories": 204,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 10.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Cheela",
+    "calories": 179,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Cheela",
+    "calories": 169,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Cheela",
+    "calories": 174,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Cheela",
+    "calories": 169,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Cheela",
+    "calories": 169,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 6.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Cheela",
+    "calories": 174,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 7.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Cheela",
+    "calories": 194,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 9.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Cheela",
+    "calories": 184,
+    "protein": 8.4,
+    "carbs": 25.4,
+    "fat": 8.4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Oatmeal",
+    "calories": 200,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 4,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Oatmeal",
+    "calories": 230,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Oatmeal",
+    "calories": 220,
+    "protein": 7.6,
+    "carbs": 41,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Oatmeal",
+    "calories": 210,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Oatmeal",
+    "calories": 215,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Oatmeal",
+    "calories": 260,
+    "protein": 8.6,
+    "carbs": 38,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Oatmeal",
+    "calories": 250,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Oatmeal",
+    "calories": 225,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Oatmeal",
+    "calories": 215,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Oatmeal",
+    "calories": 220,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Oatmeal",
+    "calories": 215,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Oatmeal",
+    "calories": 215,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Oatmeal",
+    "calories": 220,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Oatmeal",
+    "calories": 240,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Oatmeal",
+    "calories": 230,
+    "protein": 7.6,
+    "carbs": 38,
+    "fat": 7,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Pancake",
+    "calories": 234,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 6.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Pancake",
+    "calories": 264,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Pancake",
+    "calories": 254,
+    "protein": 6.4,
+    "carbs": 45,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Pancake",
+    "calories": 244,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Pancake",
+    "calories": 249,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Pancake",
+    "calories": 294,
+    "protein": 7.4,
+    "carbs": 42,
+    "fat": 12.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Pancake",
+    "calories": 284,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 11.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Pancake",
+    "calories": 259,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Pancake",
+    "calories": 249,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Pancake",
+    "calories": 254,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Pancake",
+    "calories": 249,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Pancake",
+    "calories": 249,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 7.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Pancake",
+    "calories": 254,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 8.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Pancake",
+    "calories": 274,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 10.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Pancake",
+    "calories": 264,
+    "protein": 6.4,
+    "carbs": 42,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain French Toast",
+    "calories": 298,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala French Toast",
+    "calories": 328,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable French Toast",
+    "calories": 318,
+    "protein": 11,
+    "carbs": 37,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion French Toast",
+    "calories": 308,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato French Toast",
+    "calories": 313,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer French Toast",
+    "calories": 358,
+    "protein": 12,
+    "carbs": 34,
+    "fat": 20,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese French Toast",
+    "calories": 348,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 19,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom French Toast",
+    "calories": 323,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach French Toast",
+    "calories": 313,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi French Toast",
+    "calories": 318,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina French Toast",
+    "calories": 313,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli French Toast",
+    "calories": 313,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi French Toast",
+    "calories": 318,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo French Toast",
+    "calories": 338,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg French Toast",
+    "calories": 328,
+    "protein": 11,
+    "carbs": 34,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Scrambled Eggs",
+    "calories": 200,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 15.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Scrambled Eggs",
+    "calories": 230,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Scrambled Eggs",
+    "calories": 220,
+    "protein": 15,
+    "carbs": 7,
+    "fat": 17.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Scrambled Eggs",
+    "calories": 210,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 16.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Scrambled Eggs",
+    "calories": 215,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 16.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Scrambled Eggs",
+    "calories": 260,
+    "protein": 16,
+    "carbs": 4,
+    "fat": 21.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Scrambled Eggs",
+    "calories": 250,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 20.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Scrambled Eggs",
+    "calories": 225,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 17.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Scrambled Eggs",
+    "calories": 215,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 16.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Scrambled Eggs",
+    "calories": 220,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 17.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Scrambled Eggs",
+    "calories": 215,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 16.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Scrambled Eggs",
+    "calories": 215,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 16.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Scrambled Eggs",
+    "calories": 220,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 17.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Scrambled Eggs",
+    "calories": 240,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 19.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Scrambled Eggs",
+    "calories": 230,
+    "protein": 15,
+    "carbs": 4,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Plain Omelette",
+    "calories": 220,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 17.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Masala Omelette",
+    "calories": 250,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 20.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Vegetable Omelette",
+    "calories": 240,
+    "protein": 16.0,
+    "carbs": 8.0,
+    "fat": 19.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Onion Omelette",
+    "calories": 230,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Tomato Omelette",
+    "calories": 235,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Paneer Omelette",
+    "calories": 280,
+    "protein": 17.0,
+    "carbs": 5.0,
+    "fat": 23.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Cheese Omelette",
+    "calories": 270,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 22.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mushroom Omelette",
+    "calories": 245,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 19.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Spinach Omelette",
+    "calories": 235,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Methi Omelette",
+    "calories": 240,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 19.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Pudina Omelette",
+    "calories": 235,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mooli Omelette",
+    "calories": 235,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 18.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Gobi Omelette",
+    "calories": 240,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 19.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Aloo Omelette",
+    "calories": 260,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 21.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Mixed Veg Omelette",
+    "calories": 250,
+    "protein": 16.0,
+    "carbs": 5.0,
+    "fat": 20.0,
+    "type": "balanced",
+    "mealType": [
+      "breakfast"
+    ]
+  },
+  {
+    "food": "Curry Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Chicken with Rice",
+    "calories": 415,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Chicken with Roti",
+    "calories": 345,
+    "protein": 37,
+    "carbs": 36,
+    "fat": 9.6,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Mutton with Rice",
+    "calories": 500,
+    "protein": 31,
+    "carbs": 55,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Mutton with Roti",
+    "calories": 430,
+    "protein": 31,
+    "carbs": 36,
+    "fat": 23,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Fish with Rice",
+    "calories": 370,
+    "protein": 28,
+    "carbs": 55,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Fish with Roti",
+    "calories": 300,
+    "protein": 28,
+    "carbs": 36,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Prawns with Rice",
+    "calories": 349,
+    "protein": 26,
+    "carbs": 56,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Prawns with Roti",
+    "calories": 279,
+    "protein": 26,
+    "carbs": 37,
+    "fat": 7.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Egg with Rice",
+    "calories": 328,
+    "protein": 12,
+    "carbs": 55.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Egg with Roti",
+    "calories": 258,
+    "protein": 12,
+    "carbs": 36.5,
+    "fat": 11.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Paneer with Rice",
+    "calories": 515,
+    "protein": 24,
+    "carbs": 58,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Paneer with Roti",
+    "calories": 445,
+    "protein": 24,
+    "carbs": 39,
+    "fat": 26,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Curry Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masala Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tikka Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tandoori Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Grilled Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Fried Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Steamed Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Roasted Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baked Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhuna Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Korma Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Vindaloo Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kadhai Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Do Pyaza Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Jalfrezi Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Tofu with Rice",
+    "calories": 320,
+    "protein": 14,
+    "carbs": 57,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Butter Tofu with Roti",
+    "calories": 250,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Moong Plain Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Moong Tadka Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Moong Fry Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Moong Makhani Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masoor Plain Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masoor Tadka Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masoor Fry Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Masoor Makhani Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Toor Plain Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Toor Tadka Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Toor Fry Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Toor Makhani Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Urad Plain Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Urad Tadka Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Urad Fry Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Urad Makhani Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Chana Plain Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Chana Tadka Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Chana Fry Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Chana Makhani Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Mix Plain Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Mix Tadka Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Mix Fry Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Mix Makhani Dal with Rice",
+    "calories": 400,
+    "protein": 16,
+    "carbs": 75,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Aloo Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Aloo Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Aloo Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Aloo Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Aloo Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baingan Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baingan Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baingan Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baingan Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Baingan Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhindi Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhindi Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhindi Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhindi Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Bhindi Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lauki Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lauki Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lauki Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lauki Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lauki Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tinda Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tinda Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tinda Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tinda Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Tinda Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Karela Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Karela Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Karela Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Karela Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Karela Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cabbage Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cabbage Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cabbage Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cabbage Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cabbage Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cauliflower Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cauliflower Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cauliflower Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cauliflower Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Cauliflower Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Peas Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Peas Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Peas Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Peas Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Peas Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Beans Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Beans Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Beans Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Beans Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Beans Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Capsicum Masala with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Capsicum Curry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Capsicum Sabzi with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Capsicum Fry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Capsicum Dry with Roti",
+    "calories": 290,
+    "protein": 9,
+    "carbs": 51,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Veg Biryani",
+    "calories": 450,
+    "protein": 12,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Veg Biryani",
+    "calories": 450,
+    "protein": 12,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Veg Biryani",
+    "calories": 450,
+    "protein": 12,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Veg Biryani",
+    "calories": 450,
+    "protein": 12,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Veg Biryani",
+    "calories": 450,
+    "protein": 12,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Chicken Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Chicken Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Chicken Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Chicken Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Chicken Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Mutton Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Mutton Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Mutton Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Mutton Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Mutton Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Egg Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Egg Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Egg Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Egg Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Egg Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Paneer Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Paneer Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Paneer Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Paneer Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Paneer Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Fish Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Fish Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Fish Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Fish Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Fish Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Hyderabadi Prawn Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Lucknowi Prawn Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Kolkata Prawn Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Dindigul Prawn Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Ambur Prawn Biryani",
+    "calories": 600,
+    "protein": 32,
+    "carbs": 73,
+    "fat": 18,
+    "type": "balanced",
+    "mealType": [
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "food": "Samosa",
+    "calories": 262,
+    "protein": 4,
+    "carbs": 32,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Samosa",
+    "calories": 302,
+    "protein": 6,
+    "carbs": 37,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Samosa",
+    "calories": 302,
+    "protein": 6,
+    "carbs": 37,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Samosa",
+    "calories": 302,
+    "protein": 6,
+    "carbs": 37,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Samosa",
+    "calories": 302,
+    "protein": 6,
+    "carbs": 37,
+    "fat": 16,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Pakora",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 18,
+    "fat": 10,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Pakora",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 23,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Pakora",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 23,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Pakora",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 23,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Pakora",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 23,
+    "fat": 13,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Vada Pav",
+    "calories": 290,
+    "protein": 6,
+    "carbs": 40,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Vada Pav",
+    "calories": 330,
+    "protein": 8,
+    "carbs": 45,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Vada Pav",
+    "calories": 330,
+    "protein": 8,
+    "carbs": 45,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Vada Pav",
+    "calories": 330,
+    "protein": 8,
+    "carbs": 45,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Vada Pav",
+    "calories": 330,
+    "protein": 8,
+    "carbs": 45,
+    "fat": 15,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Pav Bhaji",
+    "calories": 400,
+    "protein": 10,
+    "carbs": 60,
+    "fat": 14,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Pav Bhaji",
+    "calories": 440,
+    "protein": 12,
+    "carbs": 65,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Pav Bhaji",
+    "calories": 440,
+    "protein": 12,
+    "carbs": 65,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Pav Bhaji",
+    "calories": 440,
+    "protein": 12,
+    "carbs": 65,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Pav Bhaji",
+    "calories": 440,
+    "protein": 12,
+    "carbs": 65,
+    "fat": 17,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Chaat",
+    "calories": 200,
+    "protein": 5,
+    "carbs": 32,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Chaat",
+    "calories": 240,
+    "protein": 7,
+    "carbs": 37,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Chaat",
+    "calories": 240,
+    "protein": 7,
+    "carbs": 37,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Chaat",
+    "calories": 240,
+    "protein": 7,
+    "carbs": 37,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Chaat",
+    "calories": 240,
+    "protein": 7,
+    "carbs": 37,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Bhel Puri",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 30,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Bhel Puri",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 35,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Bhel Puri",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 35,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Bhel Puri",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 35,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Bhel Puri",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 35,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Sev Puri",
+    "calories": 220,
+    "protein": 5,
+    "carbs": 34,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Sev Puri",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 39,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Sev Puri",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 39,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Sev Puri",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 39,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Sev Puri",
+    "calories": 260,
+    "protein": 7,
+    "carbs": 39,
+    "fat": 11,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Dahi Puri",
+    "calories": 160,
+    "protein": 4,
+    "carbs": 24,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Dahi Puri",
+    "calories": 200,
+    "protein": 6,
+    "carbs": 29,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Dahi Puri",
+    "calories": 200,
+    "protein": 6,
+    "carbs": 29,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Dahi Puri",
+    "calories": 200,
+    "protein": 6,
+    "carbs": 29,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Dahi Puri",
+    "calories": 200,
+    "protein": 6,
+    "carbs": 29,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Kachori",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 22,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Kachori",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 27,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Kachori",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 27,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Kachori",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 27,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Kachori",
+    "calories": 220,
+    "protein": 6,
+    "carbs": 27,
+    "fat": 12,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mathri",
+    "calories": 120,
+    "protein": 2,
+    "carbs": 15,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Mathri",
+    "calories": 160,
+    "protein": 4,
+    "carbs": 20,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Mathri",
+    "calories": 160,
+    "protein": 4,
+    "carbs": 20,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Mathri",
+    "calories": 160,
+    "protein": 4,
+    "carbs": 20,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Mathri",
+    "calories": 160,
+    "protein": 4,
+    "carbs": 20,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Namak Para",
+    "calories": 110,
+    "protein": 2,
+    "carbs": 14,
+    "fat": 5,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Namak Para",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 19,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Namak Para",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 19,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Namak Para",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 19,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Namak Para",
+    "calories": 150,
+    "protein": 4,
+    "carbs": 19,
+    "fat": 8,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Chakli",
+    "calories": 130,
+    "protein": 2,
+    "carbs": 16,
+    "fat": 6,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Chakli",
+    "calories": 170,
+    "protein": 4,
+    "carbs": 21,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Chakli",
+    "calories": 170,
+    "protein": 4,
+    "carbs": 21,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Chakli",
+    "calories": 170,
+    "protein": 4,
+    "carbs": 21,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Chakli",
+    "calories": 170,
+    "protein": 4,
+    "carbs": 21,
+    "fat": 9,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Murukku",
+    "calories": 140,
+    "protein": 2,
+    "carbs": 17,
+    "fat": 6.5,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Masala Murukku",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 22,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Cheese Murukku",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 22,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Paneer Murukku",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 22,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  },
+  {
+    "food": "Mixed Murukku",
+    "calories": 180,
+    "protein": 4,
+    "carbs": 22,
+    "fat": 9.5,
+    "type": "balanced",
+    "mealType": [
+      "snacks"
+    ]
+  }
+]

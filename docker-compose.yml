@@ -1,0 +1,123 @@
+# Docker Compose for Local Development with MLOps Stack
+
+version: '3.8'
+
+services:
+  # MongoDB Database (start this first)
+  mongodb:
+    image: mongo:7.0
+    container_name: diet-planner-mongodb
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_DATABASE=diet_planner
+    volumes:
+      - mongodb-data:/data/db
+    networks:
+      - diet-planner-network
+    restart: unless-stopped
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/diet_planner --quiet
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Main Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: diet-planner-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - MONGODB_URI=mongodb://mongodb:27017/diet_planner
+      - JWT_SECRET=your-super-secret-jwt-key-change-this
+      - GEMINI_API_KEY=AIzaSyCsz93ArbtNgQV1KexfQ09eDiTXcKEpkoY
+      - ENVIRONMENT=development
+    # volumes:
+    #   - ./backend:/app
+    #   - backend-logs:/app/logs
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - diet-planner-network
+    restart: unless-stopped
+
+  # Frontend (for development)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    container_name: diet-planner-frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - diet-planner-network
+    restart: unless-stopped
+
+  # Prometheus for Metrics (MLOps)
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: diet-planner-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+    networks:
+      - diet-planner-network
+    restart: unless-stopped
+
+  # Grafana for Visualization (MLOps)
+  grafana:
+    image: grafana/grafana:latest
+    container_name: diet-planner-grafana
+    ports:
+      - "3001:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./monitoring/grafana/dashboards:/etc/grafana/provisioning/dashboards
+    depends_on:
+      - prometheus
+    networks:
+      - diet-planner-network
+    restart: unless-stopped
+
+  # Redis for Caching (Production-ready)
+  redis:
+    image: redis:7-alpine
+    container_name: diet-planner-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - diet-planner-network
+    restart: unless-stopped
+
+networks:
+  diet-planner-network:
+    driver: bridge
+
+volumes:
+  mongodb-data:
+  backend-logs:
+  prometheus-data:
+  grafana-data:
+  redis-data:

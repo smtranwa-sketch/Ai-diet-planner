@@ -1,4 +1,4 @@
-﻿# Smart AI Diet Planner - Production-Ready MLOps Architecture
+﻿# Smart AI Diet Planner - Production-Ready MLOps Architecture.
 
 A **production-ready AI-powered diet planning system** with enterprise-level architecture, MLOps monitoring, and versioned AI services. Built with clean architecture principles for scalability and maintainability.
 

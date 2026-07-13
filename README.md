@@ -4,7 +4,7 @@ A **production-ready AI-powered diet planning system** with enterprise-level arc
 
 ## 🚀 What's New (v2.0)
 
-This project has been transformed into a **professional-grade system** with:
+This project has been transformed into a **professional-grade system** with.:
 
 - ✅ **Clean AI Service Layer** - Versioned implementations (V1, V2) with factory pattern
 - ✅ **MLOps Infrastructure** - Structured logging, metrics, feedback loops
